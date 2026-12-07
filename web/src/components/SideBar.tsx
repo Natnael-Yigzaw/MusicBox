@@ -4,9 +4,9 @@ import styled from '@emotion/styled';
 import { FaBars, FaTimes } from 'react-icons/fa';
 
 interface SidebarProps {
-  items: Array<{ label: string; icon: JSX.Element; path: string }>;
+  items: Array<{ label: string; icon: React.JSX.Element; path: string }>;
   headerLabel: string;
-  headerIcon: JSX.Element;
+  headerIcon: React.JSX.Element;
 }
 
 const SidebarContainer = styled.nav<{ isOpen: boolean }>`
